@@ -25,6 +25,8 @@ Uitgangspunten, bronnen en wat we bewust niet meetellen: [zo vergelijken we](htt
 
 ### Lezen
 
-[Medium](https://medium.com/@stekkergids) · [Substack](https://stekkergids.substack.com/) · [X](https://x.com/stekkergids)
+[Medium](https://medium.com/@stekkergids) · [Substack](https://stekkergids.substack.com/) · [dev.to](https://dev.to/stekkergids) · [X](https://x.com/stekkergids) · [LinkedIn](https://www.linkedin.com/company/stekkergids/) · [Bluesky](https://bsky.app/profile/stekkergids.nl)
+
+Uitleg bij de dataset: [Wat een stekkerbatterij oplevert na 2027: één regressie op open data](https://dev.to/stekkergids/wat-een-stekkerbatterij-oplevert-na-2027-een-regressie-op-open-data-per-energieleverancier-39ll)
 
 <sub>Stekkergids is onafhankelijk. Sommige links op onze sites zijn affiliatelinks; die staan altijd als advertentie gemarkeerd en veranderen de rekensom niet.</sub>
