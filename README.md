@@ -17,7 +17,33 @@ Stekkergids rekent per huishouden uit wat een stekkerbatterij oplevert nu de sal
 ### Open data
 
 - [`terugleververgoeding-data`](https://github.com/stekkergids/terugleververgoeding-data): netto terugleververgoeding 2027 per Nederlandse energieleverancier en de jaaropbrengst van een stekkerbatterij, plus de Vlaamse gemiddelde injectievergoeding. CSV en JSON, licentie CC BY 4.0.
-- Rekentool op je eigen site: [rekentool embedden](https://stekkergids.nl/rekentool-embedden/).
+- Rekentool op je eigen site: zie hieronder.
+
+### Rekentool op je eigen site (gratis)
+
+Energiecoöperaties, gemeenten, Energiehuizen en installateurs mogen de rekentool gratis insluiten. Geen advertenties en geen mailformulier in de ingesloten versie; de berekening draait in de browser van de bezoeker. Enige voorwaarde: de bronregel met link blijft staan.
+
+| Versie | Cijfers | Uitleg en code |
+|---|---|---|
+| Nederland | terugleververgoeding per leverancier, regels 2027 | [stekkergids.nl/rekentool-embedden](https://stekkergids.nl/rekentool-embedden/) |
+| Vlaanderen (NL) | injectievergoeding 3,16 ct/kWh (VNR 2025), prijzen incl. Bebat | [stekkergids.be/rekentool-embedden](https://stekkergids.be/rekentool-embedden/) |
+| Belgique (FR) | mêmes chiffres belges, en français | [stekkergids.be/fr/integrer-le-simulateur](https://stekkergids.be/fr/integrer-le-simulateur/) |
+
+Vlaamse versie:
+
+```html
+<iframe id="sg-rekentool-be" src="https://stekkergids.be/embed/rekentool/" title="Rekentool thuisbatterij Vlaanderen van Stekkergids.be" loading="lazy" style="width:100%;height:2900px;border:0"></iframe>
+<p style="font-size:14px;margin:8px 0 0">Bron: <a href="https://stekkergids.be/stekkerbatterij/terugverdientijd/">Rekentool door Stekkergids.be</a></p>
+<script>window.addEventListener("message",function(e){if(e.origin==="https://stekkergids.be"&&e.data&&e.data.sgEmbed==="rekentool"){var f=document.getElementById("sg-rekentool-be");if(f)f.style.height=(e.data.h+20)+"px";}});</script>
+```
+
+Version française :
+
+```html
+<iframe id="sg-simulateur-be" src="https://stekkergids.be/fr/embed/simulateur/" title="Simulateur batterie domestique de Stekkergids.be" loading="lazy" style="width:100%;height:2900px;border:0"></iframe>
+<p style="font-size:14px;margin:8px 0 0">Source : <a href="https://stekkergids.be/fr/simulateur/">Simulateur par Stekkergids.be</a></p>
+<script>window.addEventListener("message",function(e){if(e.origin==="https://stekkergids.be"&&e.data&&e.data.sgEmbed==="rekentool"){var f=document.getElementById("sg-simulateur-be");if(f)f.style.height=(e.data.h+20)+"px";}});</script>
+```
 
 ### Hoe we rekenen
 
